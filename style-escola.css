@@ -1,23 +1,60 @@
+/* =========================================
+   1. CONFIGURAÇÕES GERAIS
+   ========================================= */
+* {
+    /* Impede que padding e borda aumentem o tamanho total dos elementos */
+    box-sizing: border-box;
+     margin: 0;
+    padding: 0 px;
+   
+}
+
 body {
     font-family: Arial, sans-serif;
     line-height: 1.6;
-    margin: 0;
-    padding: 0 20px;
+
+    
 }
 
-nav ul {
-    list-style: none;
+/* =========================================
+   2. MENU DE NAVEGAÇÃO (FLEXBOX)
+   ========================================= */
+.menu ul {
+    list-style: none; /* Remove os marcadores da lista */
     padding: 0;
-    display: flex;
+    
+    /* TODO 4: Ative o Flexbox para alinhar os itens lado a lado e fazer o 'gap' funcionar */
+    display: flex; 
     gap: 15px;
+    flex-wrap: nowrap;
 }
 
+.menu a {
+    display: block; /* Faz o link ocupar toda a área do botão */
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    color: #17334d;
+    background-color: #e3eef7;
+}
+
+.menu a:hover {
+    background-color: #cddff0;
+}
+
+/* =========================================
+   3. SEÇÕES DE CONTEÚDO
+   ========================================= */
+/* TODO 5: No HTML usamos id="beneficios", mas aqui está como classe (.). Corrija o seletor! */
 .beneficios {
     margin-left: 20px;
 }
 
+/* =========================================
+   4. TABELA DE CURSOS
+   ========================================= */
 table {
-    border-collapse: collapse;
+    border-collapse: collapse; /* Une as bordas das células */
     width: 100%;
     max-width: 600px;
     margin-top: 10px;
@@ -36,4 +73,14 @@ thead {
 tfoot td {
     font-size: 0.9em;
     color: #555;
+}
+
+/* =========================================
+   5. RESPONSIVIDADE (MOBILE)
+   ========================================= */
+@media (max-width: 600px) {
+    /* TODO 6: Em telas menores que 600px, empilhe os links do menu na vertical */
+    .menu ul {
+        flex-direction: column;
+    }
 }

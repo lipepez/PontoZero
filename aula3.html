@@ -1,73 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<!-- TODO 1: O conteúdo está em português, mas o idioma está 'en'. Altere para 'pt-BR' -->
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <!-- TODO 2: Altere o título da aba do navegador para 'Escola Tech' -->
+    <title>Escola Tech</title>
     <link rel="stylesheet" href="style-escola.css">
 </head>
 <body>
+
+    <!-- CABEÇALHO E MENU DE NAVEGAÇÃO -->
     <header>
         <h1>Escola Tech</h1>
-        <nav>
-            <ul><a href="#beneficios">Benefícios</a></ul>
-            <ul><a href="#sobre">Sobre nós</a></ul>
-            <ul><a href="#cursos">Cursos</a></ul>
+        
+        <!-- Links âncora (#) apontam para os IDs das seções abaixo -->
+        <nav class="menu">
+            <ul>
+                <li><a href="https://www.google.com.br"target="__blank">Benefícios</a></li>
+                <li><a href="./boxmodel.html#container">Sobre nós</a></li>
+                <li><a href="#cursos">Cursos</a></li>
+            </ul>
         </nav>
     </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
     <main>
+        <!-- Observe que usamos 'id="beneficios"' aqui -->
         <section id="beneficios">
             <h2>Por que estudar conosco?</h2>
             <ul>
-                <li>Aulas 100%  práticas e focadas no mercado</li>
+                <li>Aulas 100% práticas e focadas no mercado</li>
                 <li>Mentorias individuais com profissionais</li>
                 <li>Certificado reconhecido no final do curso</li>
             </ul>
         </section>
+
         <section id="sobre">
             <h2>Sobre nossa escola</h2>
-            <p>Nossa missão e formar técnicos competentes para o mercado de trabalho.
-                Formação inicial com as tecnologias: <strong>HTML, CSS e JS</strong>
+            <p>
+                Nossa missão é formar desenvolvedores competentes 
+                para o mercado de trabalho.
+                Formação inicial com as tecnologias: <strong>HTML, CSS e JS</strong>    
             </p>
         </section>
+
+        <!-- SEÇÃO COM TABELA SEMÂNTICA -->
         <section id="cursos">
             <h2>Nossos cursos</h2>
             <table>
-                <caption>Grade de curso presenciais</caption>
+                <caption>Grade de cursos presenciais</caption>
                 <thead>
                     <tr>
-                        <th>Cursos</th>
-                        <th>Horário</th>
-                        <th>Valor mensal</th>
+                        <th>Cursos</th> 
+                        <th>Horário</th> 
+                        <th>Valor Mensal</th> 
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td>Front -end Completo</td>
+                        <td>Front-end Completo</td>
                         <td>19h</td>
-                        <td>700,00$</td>
+                        <!-- Padrão brasileiro: cifrão antes do valor -->
+                        <td>R$ 700,00</td>
                     </tr>
                     <tr>
                         <td>Lógica de Programação</td>
                         <td>20h</td>
-                        <td>150,00R$</td>
-                        <tr>
-                            <td>Back -end com Django</td>
-                            <td>19h30</td>
-                            <td>900,00R$</td>
-                        </tr>
+                        <td>R$ 150,00</td>
+                    </tr>
+                    <tr>
+                        <td>Back-end com Django</td>
+                        <td>19h30</td>
+                        <td>R$ 900,00</td>
                     </tr>
                 </tbody>
                 <tfoot>
                     <tr>
-                        <td colspan="3">Desconto de 20% para pagamento a vista.</td>
+                        <!-- colspan="3" mescla as 3 colunas em uma única célula -->
+                        <td colspan="3">Desconto de 20% para pagamento à vista.</td>
                     </tr>
                 </tfoot>
             </table>
         </section>
     </main>
+
+    <!-- RODAPÉ -->
     <footer>
-        <p>&copy: 2026 Escola Tech. Todos os direitos reservados.</p>
+        <!-- TODO 3: Corrija a entidade do símbolo de copyright (troque ':' por ';') -->
+        <p>&copy; 2026 Escola Tech. Todos os direitos reservados.</p>
     </footer>
+
 </body>
 </html>

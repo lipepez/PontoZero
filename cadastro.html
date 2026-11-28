@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        a {
+            text-decoration: none;
+            color: #1d5d91;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #123c60;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1d5d91;
+            margin-top: 25px;
+        }
+
+        form {
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        fieldset {
+            border: 2px solid #b5cfe3;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        legend {
+            color: #1d5d91;
+            font-weight: bold;
+            padding: 0 10px;
+        }
+
+        label, span {
+            display: inline-block;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 18px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #1d5d91;
+        }
+
+        p {
+            color: #333;
+            font-weight: bold;
+        }
+
+        input[type="radio"] {
+            margin-left: 5px;
+            accent-color: #1d5d91;
+        }
+
+        button {
+            background-color: #1d5d91;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #123c60;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <a href="./index.html">Ir a Página Inicial</a>
+
+    <h1>CADASTRO</h1>
+
+    <form>
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <span>Nome:</span>
+            <input type="text" placeholder="Nome" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="E-mail" required>
+
+            <label for="chegada">Data de Chegada</label>
+            <input type="date" id="chegada" required>
+
+            <label for="hospedes">N. De Hóspedes</label>
+            <input type="number" id="hospedes" placeholder="Número" required>
+
+            <div>
+                <p>Tipo De Quarto:</p>
+
+                <input type="radio" name="tipoquarto" id="solteiro">
+                <label for="solteiro">Solteiro</label>
+
+                <input type="radio" name="tipoquarto" id="casal">
+                <label for="casal">Casal</label>
+
+                <input type="radio" name="tipoquarto" id="misto">
+                <label for="misto">Misto</label>
+            </div>
+
+            <br>
+
+            <label for="obs">Observação</label>
+            <input type="text" name="obs" id="obs">
+
+            <button type="submit">Enviar</button>
+
+        </fieldset>
+    </form>
+
+</body>
+</html>
